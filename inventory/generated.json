@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 14:50 UTC",
+  "generated_at": "2026-12-06 14:49 UTC",
   "services": [
     {
       "repo": "Fuel_Management_System",
@@ -84,7 +84,7 @@
           "name": "mail.simba.services",
           "url": "https://mail.simba.services/",
           "edge": "Stalwart :443 \u00b7 Let's Encrypt \u00b7 not Cloudflare",
-          "probe": "200"
+          "probe": "URLError"
         },
         {
           "name": "simba.services MX",
